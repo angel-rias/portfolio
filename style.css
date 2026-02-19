@@ -1,0 +1,338 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: #333;
+}
+
+/* Add these below your existing styles */
+
+section{
+    padding: 100px 20px; /* adds vertical space for scrolling */
+}
+
+.project {
+    background-color: #fff;
+    padding: 20px;
+    margin: 10px auto;
+    width: 60%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+#projects h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.project h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.project p{
+    font-size: 1em;
+    color: #555;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 5ox 15px rgba(0, 0, 0, 0.2);
+}
+
+nav{
+    background-color: #222;
+    padding: 15px 20px;
+    position: sticky; /* keeps navbarat top */
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ulli {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f39c12; /* orange hover color */
+}
+
+section {
+    padding: 100px 20px;
+}
+
+section h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 1.1em;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+section#contact a {
+    color:#f39c12;
+    text-decoration: none;
+}
+
+section#contact a:hover {
+    text-decoration: underline;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a1a; /* dark header */
+    color: #fff;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.3em;
+    margin: 15px 0 30px;
+}
+
+header button {
+    background-color: #f39c12; /* orange button */
+    border: none;
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+head button:hover {
+    background-color: #e67e22; /* slightly darker on hover */
+}
+
+nav {
+    background-color: #222;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+text-decoration: none;
+color: white;
+font-weight: bold;
+transition: color 0.3s;
+}
+
+nav ul li a:hover {
+color: #f39c12;
+}
+
+#projects h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.project {
+    background-color: #fff;
+    padding: 25px;
+    margin: 20px auto;
+    width: 60%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) ;
+}
+
+.project h3 {
+    font-size: 1.7em;
+    margin-bottom: 15px;
+}
+
+.project p {
+font-size: 1.1em;
+color: #555;
+}
+
+section {
+    padding: 100px 20px;
+}
+
+section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 1.2em;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+section#contact a {
+    color: #f39c12;
+    text-decoration: none;
+}
+
+section#contact a:hover {
+    text-decoration: underline;
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0 0 15px 0;
+    font-size: 0.9em;
+}
+
+footer .social-links a {
+    color: #f39c12;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+    color: #e67e22;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+
+    header p {
+        font-size: 1em;
+    }
+
+    header button {
+        padding: 12px 25px;
+        font-size: 0.9em;
+    }
+
+    .project {
+        width: 90%;
+        padding: 20px;
+    }
+
+    section p {
+        font-size: 1em;
+        padding: 0 10px;
+    }
+
+    footer .social-links a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+footer .social-links a {
+    color: #f39c12;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight:
+
+    header button {
+    background-color: #f39c12;
+    border: none;
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+header button:hover {
+    background-color: #e67e22;
+    transform: scale(1.05) rotate(-1deg); /* slight scale + tilt */
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    padding: 12px 

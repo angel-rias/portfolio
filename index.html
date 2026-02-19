@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Angel Ganga Santhanu | Web Developer</title>
+    <title>My Portfolio</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <h1>Hi, I'm Angel Ganga Santhanu</h1>
+    <p>Aspiring Web Developer</p>
+    <button
+        onclick="document.getElementaryById('projects').scrollIntoView({behaviour:'smooth'})">
+        View My Work
+    </button>
+    <section id=""projects">
+    <h2>My Projects</h2>
+<div class="project">
+    <h3>Project 1</h3>
+<p>Description coming soon.</p>
+</div>
+<div class="project"
+<h3>Project 2</h3>
+<p>Description coming soon.</p>
+</div>
+</section>
+<footer>
+    <p>&copy; 2026 Angel Ganga Santhanu. All rights reserved.</p>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+        <a href="https://github.com/yourprofile" target="_blank">GitHub</a>
+        <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a>
+    </div>
+</footer>
+<button id="backToTop">↑ Top</button>
+<script>
+    const backToTop = document.getElementById('backToTop');
+
+    // Show or hide button on scroll
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) { // show after scrolling 300px
+            backToTop.style.display = 'block';
+        } else {
+            backToTop.style.display = 'none';
+        }
+    });
+
+    // Smooth scroll to top when clicked
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+
+   </body>
+
+    </html>
+
+    <header>
+        <h1>Hi, I'm Angel Ganga Santhanu</h1>
+        <p>Aspiring Web Developer</p>
+        <button
+        onclick="document.getElementaryById('Projects').scrollIntoView( {behaviour:'smooth'})">
+    View My Work
+</button>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Angel Ganga Santhanu, an aspiring web developer passionate about building clean and functional websites. I enjoy learning new technologies and improving my coding skills everyday.</p>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email:ga6419037@gmail.com</p>
+    <p>LinkedIn: <a
+        href="https://www.linkedin.com/in/yourprofile"
+        target="_blank">yourprofile</a></p>
+</section>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projets"Projects></a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1>Hi I'm Angel Ganga Santhanu</h1>
+        <p>Aspiring Web Developer</p>
+        <button
+        onclick="document.getElementaryById('projects').scrollIntoView( {behaviour:'smooth'})">
+    View My Work
+</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="projects">Projects</a></li>
+            <li><a href="contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="project">
+        <img src="https://via.placeholder.com/400x200"
+        alt="Project 1">
+        <h3>Project 1</h3>
+        <p>Description coming soon</p>
+    </div>
+    
+        <div class="project">
+            <img src="https://via.placeholder.com/400x200"
+            alt="Project 2">
+            <h3>Project 2</h3>
+            <p>Description coming soon</p>
+        </div>
+
+
+    
